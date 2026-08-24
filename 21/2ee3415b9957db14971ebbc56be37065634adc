@@ -1,0 +1,32 @@
+CHANGELOG.md
+  h_14924c2b0c54d0 10-13,16
+README.md
+  h_14924c2b0c54d0 561-578
+src/handlers/session-backfill.ts
+  h_14924c2b0c54d0 1,78-81,96-112
+src/handlers/session-flush.ts
+  h_14924c2b0c54d0 21,147-149
+src/handlers/session-live-index.ts
+  h_14924c2b0c54d0 1,55-67
+src/index.ts
+  h_14924c2b0c54d0 61,171-182,184-185,192-209,327-340,342,347,350,354-356
+src/lifecycle-timing.ts
+  h_14924c2b0c54d0 1-54
+src/store/db.ts
+  h_14924c2b0c54d0 8,267-270,273,275-293,296-298,316-327,1141-1146
+tests/handlers/session-flush.test.ts
+  h_14924c2b0c54d0 86,526-549
+tests/lifecycle-timing.test.ts
+  h_14924c2b0c54d0 1-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "212ee3415b9957db14971ebbc56be37065634adc",
+  "prompts": {},
+  "humans": {
+    "h_14924c2b0c54d0": {
+      "author": "Andrii Semenkov <andriis@ext.inditex.com>"
+    }
+  }
+}
